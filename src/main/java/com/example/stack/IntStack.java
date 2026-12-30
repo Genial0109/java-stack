@@ -20,7 +20,7 @@ public class IntStack {
     }
 
     public int size() {
-        return items.size();
+        return this.items.size();
     }
 
     public boolean isEmpty() {
