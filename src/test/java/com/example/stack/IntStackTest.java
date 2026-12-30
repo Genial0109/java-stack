@@ -21,4 +21,9 @@ class IntStackTest {
         assertTrue(s.isEmpty());
         assertEquals(0, s.size());
     }
+
+@Test
+void popOnEmptyThrows() {
+    org.junit.jupiter.api.Assertions.assertThrows(java.util.NoSuchElementException.class, () -> new IntStack().pop());
+}
 }
