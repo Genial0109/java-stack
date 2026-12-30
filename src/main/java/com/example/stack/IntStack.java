@@ -23,7 +23,8 @@ public class IntStack {
         return items.size();
     }
 
-    public boolean isEmpty() {
+    public boolean isEmpty()
+    {
         return items.isEmpty();
     }
 }
