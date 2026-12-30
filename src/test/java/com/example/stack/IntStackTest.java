@@ -21,4 +21,11 @@ class IntStackTest {
         assertTrue(s.isEmpty());
         assertEquals(0, s.size());
     }
+
+@Test
+void pushIncreasesSize() {
+    IntStack s = new IntStack();
+    s.push(7);
+    assertEquals(1, s.size());
+}
 }
