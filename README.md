@@ -7,3 +7,5 @@ Extracted from a larger service so it can be tested on its own. The main code is
 ```
 mvn -q test
 ```
+
+![logo](docs/logo.png)
